@@ -1,0 +1,182 @@
+[
+  {
+    "speaker": "Speaker A",
+    "text": "Okay, let's start. Morning, everyone. Before we begin, did anyone watch the match last night?",
+    "start_ms": 120,
+    "end_ms": 8610
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "I did. Terrible ending. Let's not talk about it.",
+    "start_ms": 8670,
+    "end_ms": 14480
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Agreed. Moving on. Alright. First item: the checkout bug. Rahul, where are we?",
+    "start_ms": 14510,
+    "end_ms": 24440
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "So the payment page crashes when someone applies two discount codes together. I found the cause. It's in the coupon validation function. I can fix it, but I need a day for testing.",
+    "start_ms": 25530,
+    "end_ms": 39790
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Can you have it done by Friday?",
+    "start_ms": 39800,
+    "end_ms": 42630
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Yes, Friday works. I'll fix the double-coupon crash and add tests for it.",
+    "start_ms": 42680,
+    "end_ms": 49470
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Great. That's a high priority since customers are hitting it every day.",
+    "start_ms": 49480,
+    "end_ms": 55940
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Thank you. I've had about 15 complaints this week alone.",
+    "start_ms": 56010,
+    "end_ms": 60810
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Next item. Neha, the onboarding emails.",
+    "start_ms": 60890,
+    "end_ms": 65380
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Right. New users say the welcome email is confusing. It has too many links. I'd like to rewrite it with just one clear button.",
+    "start_ms": 65450,
+    "end_ms": 75330
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Makes sense. Can you draft the new version?",
+    "start_ms": 75370,
+    "end_ms": 79390
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Sure, I'll send the draft to you by next Wednesday.",
+    "start_ms": 79410,
+    "end_ms": 83790
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Perfect. Medium priority.",
+    "start_ms": 83810,
+    "end_ms": 87150
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Small thing on that. When the new email is ready, I'll need to update the template in the system. Just let me know.",
+    "start_ms": 87170,
+    "end_ms": 97780
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Will do.",
+    "start_ms": 97810,
+    "end_ms": 99460
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Okay, third item. The client report for Greenleaf Foods. They want monthly order numbers.",
+    "start_ms": 100640,
+    "end_ms": 108410
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "I can pull the data from the database.",
+    "start_ms": 108420,
+    "end_ms": 111760
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Good. Rahul, please pull last month's order data for Greenleaf. Neha, can you turn it into a short report and send it to the client?",
+    "start_ms": 111780,
+    "end_ms": 122830
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Yes. When do they need it?",
+    "start_ms": 122900,
+    "end_ms": 125870
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "End of next week, so the 6th.",
+    "start_ms": 125940,
+    "end_ms": 128660
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Got it. Rahul, if you can get me the data by Tuesday, I'll have the report out by the 6th.",
+    "start_ms": 129610,
+    "end_ms": 135630
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Tuesday is fine.",
+    "start_ms": 135680,
+    "end_ms": 137440
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Last thing. I've been thinking we should maybe add dark mode to the app at some point. No decision yet, just an idea. Let's discuss it next month.",
+    "start_ms": 137760,
+    "end_ms": 150440
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Customers would like that.",
+    "start_ms": 150480,
+    "end_ms": 152950
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Sounds fun, but not this sprint, please.",
+    "start_ms": 153040,
+    "end_ms": 156510
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Agreed, not this sprint. Oh, and one more, someone needs to update the FAQ page with the new return policy.",
+    "start_ms": 157450,
+    "end_ms": 166040
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "I can take that.",
+    "start_ms": 166080,
+    "end_ms": 168100
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Thanks, Neha. No rush on that one. Okay, I think that's everything. Quick recap: Rahul fixes the coupon bug by Friday, Neha drafts the email by Wednesday, Rahul sends Greenleaf data by Tuesday, Neha sends the report by the 6th, and Neha updates the FAQ. Thanks, everyone.",
+    "start_ms": 168480,
+    "end_ms": 192530
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Thanks. Bye.",
+    "start_ms": 192540,
+    "end_ms": 195180
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Bye.",
+    "start_ms": 195180,
+    "end_ms": 196460
+  }
+]
