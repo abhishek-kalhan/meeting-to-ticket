@@ -9,7 +9,7 @@ Setup (once):
     python -m pip install edge-tts
 
 Run:
-    python make_sample_audio.py
+    python scripts/make_sample_audio.py   (run from the project folder)
 
 Output:
     samples/meeting1.mp3

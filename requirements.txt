@@ -1,0 +1,4 @@
+anthropic>=2.14,<3
+assemblyai>=1.10,<2
+pydantic>=2.14,<3
+python-dotenv>=1.2,<2

@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:07.300
+<v Priya Mehta>Okay, let's start. Morning, everyone. Before we begin, did anyone watch the match last night?</v>
+
+2
+00:00:07.650 --> 00:00:11.470
+<v Rahul Verma>I did. Terrible ending. Let's not talk about it.</v>
+
+3
+00:00:11.820 --> 00:00:13.360
+<v Neha Kapoor>Agreed. Moving on.</v>
+
+4
+00:00:13.710 --> 00:00:17.910
+<v Priya Mehta>Alright. First item: the checkout bug. Rahul, where are we?</v>
+
+5
+00:00:18.260 --> 00:00:24.740
+<v Rahul Verma>So the payment page crashes when someone applies two discount codes together. I found the cause.</v>
+
+6
+00:00:25.090 --> 00:00:31.950
+<v Rahul Verma>It's in the coupon validation function. I can fix it, but I need a day for testing.</v>
+
+7
+00:00:32.300 --> 00:00:35.360
+<v Priya Mehta>Can you have it done by Friday?</v>
+
+8
+00:00:35.710 --> 00:00:41.050
+<v Rahul Verma>Yes, Friday works. I'll fix the double-coupon crash and add tests for it.</v>
+
+9
+00:00:41.400 --> 00:00:46.360
+<v Priya Mehta>Great. That's a high priority, since customers are hitting it every day.</v>
+
+10
+00:00:46.710 --> 00:00:50.910
+<v Neha Kapoor>Thank you. I've had about fifteen complaints this week alone.</v>
+
+11
+00:00:51.260 --> 00:00:53.940
+<v Priya Mehta>Next item. Neha, the onboarding emails.</v>
+
+12
+00:00:54.290 --> 00:01:00.010
+<v Neha Kapoor>Right. New users say the welcome email is confusing. It has too many links.</v>
+
+13
+00:01:00.360 --> 00:01:04.560
+<v Neha Kapoor>I'd like to rewrite it with just one clear button.</v>
+
+14
+00:01:04.910 --> 00:01:08.350
+<v Priya Mehta>Makes sense. Can you draft the new version?</v>
+
+15
+00:01:08.700 --> 00:01:12.900
+<v Neha Kapoor>Sure. I'll send the draft to you by next Wednesday.</v>
+
+16
+00:01:13.250 --> 00:01:14.790
+<v Priya Mehta>Perfect. Medium priority.</v>
+
+17
+00:01:15.140 --> 00:01:22.760
+<v Rahul Verma>Small thing on that. When the new email is ready, I'll need to update the template in the system.</v>
+
+18
+00:01:23.110 --> 00:01:25.030
+<v Rahul Verma>Just let me know.</v>
+
+19
+00:01:25.380 --> 00:01:26.540
+<v Neha Kapoor>Will do.</v>
+
+20
+00:01:26.890 --> 00:01:32.610
+<v Priya Mehta>Okay. Third item: the client report for GreenLeaf Foods. They want monthly order numbers.</v>
+
+21
+00:01:32.960 --> 00:01:36.400
+<v Rahul Verma>I can pull the data from the database.</v>
+
+22
+00:01:36.750 --> 00:01:40.950
+<v Priya Mehta>Good. Rahul, please pull last month's order data for GreenLeaf.</v>
+
+23
+00:01:41.300 --> 00:01:47.400
+<v Priya Mehta>Neha, can you turn it into a short report and send it to the client?</v>
+
+24
+00:01:47.750 --> 00:01:50.430
+<v Neha Kapoor>Yes. When do they need it?</v>
+
+25
+00:01:50.780 --> 00:01:53.840
+<v Priya Mehta>End of next week, so the 6th.</v>
+
+26
+00:01:54.190 --> 00:02:02.190
+<v Neha Kapoor>Got it. Rahul, if you can get me the data by Tuesday, I'll have the report out by the 6th.</v>
+
+27
+00:02:02.540 --> 00:02:04.080
+<v Rahul Verma>Tuesday is fine.</v>
+
+28
+00:02:04.430 --> 00:02:11.290
+<v Priya Mehta>Last thing. I've been thinking we should maybe add dark mode to the app at some point.</v>
+
+29
+00:02:11.640 --> 00:02:16.220
+<v Priya Mehta>No decision yet, just an idea. Let's discuss it next month.</v>
+
+30
+00:02:16.570 --> 00:02:18.490
+<v Neha Kapoor>Customers would like that.</v>
+
+31
+00:02:18.840 --> 00:02:21.900
+<v Rahul Verma>Sounds fun, but not this sprint, please.</v>
+
+32
+00:02:22.250 --> 00:02:30.250
+<v Priya Mehta>Agreed, not this sprint. Oh, and one more: someone needs to update the FAQ page with the new return policy.</v>
+
+33
+00:02:30.600 --> 00:02:32.520
+<v Neha Kapoor>I can take that.</v>
+
+34
+00:02:32.870 --> 00:02:35.930
+<v Priya Mehta>Thanks, Neha. No rush on that one.</v>
+
+35
+00:02:36.280 --> 00:02:38.580
+<v Priya Mehta>Okay, I think that's everything.</v>
+
+36
+00:02:38.930 --> 00:02:51.870
+<v Priya Mehta>Quick recap: Rahul fixes the coupon bug by Friday, Neha drafts the email by Wednesday, Rahul sends GreenLeaf data by Tuesday, Neha sends the report by the 6th, and Neha updates the FAQ.</v>
+
+37
+00:02:52.220 --> 00:02:53.380
+<v Priya Mehta>Thanks, everyone.</v>
+
+38
+00:02:53.730 --> 00:02:54.890
+<v Rahul Verma>Thanks. Bye.</v>
+
+39
+00:02:55.240 --> 00:02:56.020
+<v Neha Kapoor>Bye!</v>

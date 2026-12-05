@@ -1,0 +1,9 @@
+[project]
+name = "meeting-to-ticket"
+version = "0.1.0"
+description = "Turn meeting recordings or transcripts into reviewed Jira tickets using Claude."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
