@@ -1,5 +1,7 @@
 # Meeting-to-Ticket
 
+https://github.com/user-attachments/assets/ad3cb214-4d2f-4fcb-9141-6ab9f3d76713
+
 Turn a meeting recording or transcript into clean, reviewed tickets, ready for Jira.
 
 > Work in progress: demo GIF and hosted demo coming next.
