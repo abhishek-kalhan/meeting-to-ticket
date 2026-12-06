@@ -1,4 +1,4 @@
-"""All prompt text in one place, so it's easy to review and improve (and to track in git)."""
+"""All prompt text in one place, so it's easy to review and improve"""
 
 SPEAKER_ID_PROMPT = """Here is a meeting transcript where speakers have generic labels.
 Work out each speaker's real first name, using only clues inside the transcript.

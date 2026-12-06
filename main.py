@@ -19,6 +19,7 @@ from meeting_to_ticket.config import ConfigError
 from meeting_to_ticket.llm import StructuredOutputError
 from meeting_to_ticket.pipeline import run_pipeline, save_result
 from meeting_to_ticket.sources import TranscriptionError, UnsupportedInputError
+from meeting_to_ticket.integrations.jira import create_tickets
 
 
 def parse_args() -> argparse.Namespace:
@@ -28,6 +29,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--out", type=Path, default=Path("outputs"), help="Folder for results (default: outputs/)")
     parser.add_argument("--no-names", action="store_true", help="Skip working out real names for 'Speaker A' labels")
     parser.add_argument("-v", "--verbose", action="store_true", help="Show debug logs")
+    parser.add_argument("--jira", action="store_true", help="Create the JIRA tickets")
+    parser.add_argument("--dry-run", action="store_true", help="With --jira: only show what would be created")
     return parser.parse_args()
 
 
@@ -70,6 +73,12 @@ def main() -> int:
     print("\nSaved:")
     for name, path in paths.items():
         print(f"  {name}: {path}")
+
+    if args.jira:
+        label = "Jira (dry run)" if args.dry_run else "Jira"
+        print(f"\n{label}")
+        for ticket, key in create_tickets(tickets, dry_run=args.dry_run):
+            print(f"{key}   {ticket.title}")
     return 0
 
 

@@ -12,3 +12,11 @@
 - Eval vs answer key: 5/5 tickets on both audio and Teams paths, 0 extra, 0 wrong owners.
 - Claude left Speaker A unnamed instead of guessing (Priya is never named in the meeting). FAQ ticket got no priority because "no rush" was not treated as a stated priority.
 - Restructured into a package: schemas/, sources/, llm/, pipeline.py, plus 17 offline tests with a fake client.
+
+## Day 4
+- Created the first Jira ticket from a meeting (MTT-1) with a POST to /rest/api/3/issue, using basic auth (email + API token).
+- Jira's new UI says "spaces" and "work items", but the API still says "project" and "issue". The project key (MTT) decides where tickets go.
+- The description must be in Atlassian Document Format (ADF): JSON nodes like doc -> paragraph -> text, not a plain string.
+- Jira Cloud only accepts an account ID for the assignee (a privacy rule), not a name or email. For now, assignee and due date go in the description. Next step: a team roster (name -> email -> account ID).
+- A "None" in a URL meant .env was never loaded: os.getenv only sees .env values after load_dotenv() runs. That's why settings should live in config.py.
+- A dry run first, then the real call, is a safe pattern for anything that creates real data.
