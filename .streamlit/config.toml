@@ -1,0 +1,30 @@
+# Theme for Streamlit's own widgets (buttons, inputs, the ticket table).
+# Botanical palette: greens for actions, brass for tickets, plum for "needs a person". See ui/palette.py.
+[theme]
+base = "light"
+primaryColor = "#2F4A3A"
+backgroundColor = "#E9ECE4"
+secondaryBackgroundColor = "#F5F6F0"
+textColor = "#1F2B24"
+linkColor = "#2F4A3A"
+borderColor = "#D3D8CC"
+dataframeBorderColor = "#DDE2D6"
+dataframeHeaderBackgroundColor = "#E1E6DA"
+dataframeHeaderTextColor = "#66705F"
+yellowColor = "#9C7E3F"
+redColor = "#9E3B32"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap"
+headingFont = "Marcellus:https://fonts.googleapis.com/css2?family=Marcellus&display=swap"
+headingFontWeights = 400
+baseRadius = "12px"
+buttonRadius = "full"
+showSidebarBorder = false
+
+# The sidebar is deep pine, like the cover of a field notebook.
+[theme.sidebar]
+backgroundColor = "#1F2B24"
+secondaryBackgroundColor = "#2A3830"
+textColor = "#E9ECE4"
+primaryColor = "#C9AE6E"
+borderColor = "#3A4A40"
+linkColor = "#C9AE6E"

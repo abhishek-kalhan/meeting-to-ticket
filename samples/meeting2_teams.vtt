@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:01.500 --> 00:00:09.592
+<v Arjun Mehra>Hi all, let's get going. This is the release check-in for version 2.4 of the Saffron app. Is everyone here?</v>
+
+2
+00:00:09.942 --> 00:00:15.342
+<v Kavya Iyer>I'm here. Sorry, my camera is acting up again, so audio only today.</v>
+
+3
+00:00:15.692 --> 00:00:22.245
+<v Daniel Brooks>Here. Though I've had about four coffees, so apologies in advance if I talk too fast.</v>
+
+4
+00:00:22.595 --> 00:00:30.687
+<v Arjun Mehra>Ha, noted. Okay, big topic first. Daniel, the order API was timing out during the Friday dinner rush. What happened?</v>
+
+5
+00:00:31.037 --> 00:00:44.513
+<v Daniel Brooks>So the rate limiter is too strict. When traffic spikes, it starts rejecting real customers along with the bots. I need to rewrite the limiter so it counts per user, not per IP address.</v>
+
+6
+00:00:44.863 --> 00:00:50.647
+<v Arjun Mehra>That's the top priority for this release. Can you have it done by Wednesday?</v>
+
+7
+00:00:50.997 --> 00:00:57.935
+<v Daniel Brooks>Yes, Wednesday is fine. I'll rewrite the rate limiter and load test it against last Friday's traffic.</v>
+
+8
+00:00:58.285 --> 00:01:06.377
+<v Sana Qureshi>When it's ready, give me a heads-up and I'll run the full checkout regression on staging before we ship it.</v>
+
+9
+00:01:06.727 --> 00:01:10.203
+<v Daniel Brooks>Will do, I'll ping you on Wednesday morning.</v>
+
+10
+00:01:10.553 --> 00:01:14.799
+<v Arjun Mehra>Great. Kavya, the new restaurant menu screens. Where are we?</v>
+
+11
+00:01:15.149 --> 00:01:31.318
+<v Kavya Iyer>The designs are done, but the dietary filters are still confusing. In testing, three out of five people couldn't find the vegan filter. I want to move the filters to the top of the menu and use icons instead of text.</v>
+
+12
+00:01:31.668 --> 00:01:37.068
+<v Arjun Mehra>Makes sense. Can you get the updated designs to the team by Thursday?</v>
+
+13
+00:01:37.418 --> 00:01:42.433
+<v Kavya Iyer>Thursday works. I'll share the updated menu designs in the design channel.</v>
+
+14
+00:01:42.783 --> 00:01:52.413
+<v Sana Qureshi>Can I add one thing? The filter icons need text labels for screen readers. Last release we failed the accessibility check on exactly this.</v>
+
+15
+00:01:52.763 --> 00:01:58.163
+<v Kavya Iyer>Good catch. I'll add the screen reader labels to the design spec too.</v>
+
+16
+00:01:58.513 --> 00:02:05.836
+<v Arjun Mehra>Next, the push notification bug. Some users are getting the 'your order is on the way' message twice.</v>
+
+17
+00:02:06.186 --> 00:02:16.586
+<v Daniel Brooks>I looked at that briefly. I think it's a retry in the notification service, but I honestly don't have time this week with the rate limiter.</v>
+
+18
+00:02:16.936 --> 00:02:27.336
+<v Arjun Mehra>Okay. Kavya, I know it's not your area, but could you at least pull the user reports together so we know how many people it affects?</v>
+
+19
+00:02:27.686 --> 00:02:31.162
+<v Kavya Iyer>Hmm, I'm pretty swamped with the menu work.</v>
+
+20
+00:02:31.512 --> 00:02:43.450
+<v Sana Qureshi>I can do it instead. I already have most of the support tickets open from testing. I'll put together the list of affected users and the phone models by Tuesday.</v>
+
+21
+00:02:43.800 --> 00:02:54.584
+<v Arjun Mehra>Perfect, thank you. Then someone needs to actually fix the duplicate notification after the release. We don't have an owner yet, so let's at least track it.</v>
+
+22
+00:02:54.934 --> 00:02:58.795
+<v Daniel Brooks>Agreed, let's log it so it doesn't get lost.</v>
+
+23
+00:02:59.145 --> 00:03:04.929
+<v Arjun Mehra>Last thing. Marketing asked whether we could add a dark mode in this release.</v>
+
+24
+00:03:05.279 --> 00:03:09.909
+<v Kavya Iyer>I'd love that, but not in 2.4. It touches every screen.</v>
+
+25
+00:03:10.259 --> 00:03:20.659
+<v Arjun Mehra>Agreed. We're not doing dark mode this release. Maybe we revisit it next quarter. Also, decision: the release date stays the 18th, we're not moving it.</v>
+
+26
+00:03:21.009 --> 00:03:26.024
+<v Daniel Brooks>Fine by me, as long as the limiter is in by Wednesday.</v>
+
+27
+00:03:26.374 --> 00:03:35.620
+<v Arjun Mehra>One more from me. I'll update the release notes and send them to the support team before launch, so they know what changed.</v>
+
+28
+00:03:35.970 --> 00:03:42.908
+<v Sana Qureshi>And can whoever owns the app store listing update the screenshots? They still show the old menu.</v>
+
+29
+00:03:43.258 --> 00:03:49.427
+<v Arjun Mehra>Good point. Kavya, can you send the new screenshots once the menu designs are final?</v>
+
+30
+00:03:49.777 --> 00:03:52.484
+<v Kavya Iyer>Yes, I'll export them after Thursday.</v>
+
+31
+00:03:52.834 --> 00:03:57.464
+<v Arjun Mehra>Great. That's everything. Thanks everyone, and Daniel, maybe switch to water.</v>
+
+32
+00:03:57.814 --> 00:03:58.983
+<v Daniel Brooks>No promises.</v>

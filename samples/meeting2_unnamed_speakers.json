@@ -1,0 +1,194 @@
+[
+  {
+    "speaker": "Speaker A",
+    "text": "Hi all, let's get going. This is the release check-in for version 2.4 of the Saffron app. Is everyone here?",
+    "start_ms": 1500,
+    "end_ms": 9592
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "I'm here. Sorry, my camera is acting up again, so audio only today.",
+    "start_ms": 9942,
+    "end_ms": 15342
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Here. Though I've had about four coffees, so apologies in advance if I talk too fast.",
+    "start_ms": 15692,
+    "end_ms": 22245
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Ha, noted. Okay, big topic first. Daniel, the order API was timing out during the Friday dinner rush. What happened?",
+    "start_ms": 22595,
+    "end_ms": 30687
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "So the rate limiter is too strict. When traffic spikes, it starts rejecting real customers along with the bots. I need to rewrite the limiter so it counts per user, not per IP address.",
+    "start_ms": 31037,
+    "end_ms": 44513
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "That's the top priority for this release. Can you have it done by Wednesday?",
+    "start_ms": 44863,
+    "end_ms": 50647
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Yes, Wednesday is fine. I'll rewrite the rate limiter and load test it against last Friday's traffic.",
+    "start_ms": 50997,
+    "end_ms": 57935
+  },
+  {
+    "speaker": "Speaker D",
+    "text": "When it's ready, give me a heads-up and I'll run the full checkout regression on staging before we ship it.",
+    "start_ms": 58285,
+    "end_ms": 66377
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Will do, I'll ping you on Wednesday morning.",
+    "start_ms": 66727,
+    "end_ms": 70203
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Great. Kavya, the new restaurant menu screens. Where are we?",
+    "start_ms": 70553,
+    "end_ms": 74799
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "The designs are done, but the dietary filters are still confusing. In testing, three out of five people couldn't find the vegan filter. I want to move the filters to the top of the menu and use icons instead of text.",
+    "start_ms": 75149,
+    "end_ms": 91318
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Makes sense. Can you get the updated designs to the team by Thursday?",
+    "start_ms": 91668,
+    "end_ms": 97068
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Thursday works. I'll share the updated menu designs in the design channel.",
+    "start_ms": 97418,
+    "end_ms": 102433
+  },
+  {
+    "speaker": "Speaker D",
+    "text": "Can I add one thing? The filter icons need text labels for screen readers. Last release we failed the accessibility check on exactly this.",
+    "start_ms": 102783,
+    "end_ms": 112413
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Good catch. I'll add the screen reader labels to the design spec too.",
+    "start_ms": 112763,
+    "end_ms": 118163
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Next, the push notification bug. Some users are getting the 'your order is on the way' message twice.",
+    "start_ms": 118513,
+    "end_ms": 125836
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "I looked at that briefly. I think it's a retry in the notification service, but I honestly don't have time this week with the rate limiter.",
+    "start_ms": 126186,
+    "end_ms": 136586
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Okay. Kavya, I know it's not your area, but could you at least pull the user reports together so we know how many people it affects?",
+    "start_ms": 136936,
+    "end_ms": 147336
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Hmm, I'm pretty swamped with the menu work.",
+    "start_ms": 147686,
+    "end_ms": 151162
+  },
+  {
+    "speaker": "Speaker D",
+    "text": "I can do it instead. I already have most of the support tickets open from testing. I'll put together the list of affected users and the phone models by Tuesday.",
+    "start_ms": 151512,
+    "end_ms": 163450
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Perfect, thank you. Then someone needs to actually fix the duplicate notification after the release. We don't have an owner yet, so let's at least track it.",
+    "start_ms": 163800,
+    "end_ms": 174584
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Agreed, let's log it so it doesn't get lost.",
+    "start_ms": 174934,
+    "end_ms": 178795
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Last thing. Marketing asked whether we could add a dark mode in this release.",
+    "start_ms": 179145,
+    "end_ms": 184929
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "I'd love that, but not in 2.4. It touches every screen.",
+    "start_ms": 185279,
+    "end_ms": 189909
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Agreed. We're not doing dark mode this release. Maybe we revisit it next quarter. Also, decision: the release date stays the 18th, we're not moving it.",
+    "start_ms": 190259,
+    "end_ms": 200659
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "Fine by me, as long as the limiter is in by Wednesday.",
+    "start_ms": 201009,
+    "end_ms": 206024
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "One more from me. I'll update the release notes and send them to the support team before launch, so they know what changed.",
+    "start_ms": 206374,
+    "end_ms": 215620
+  },
+  {
+    "speaker": "Speaker D",
+    "text": "And can whoever owns the app store listing update the screenshots? They still show the old menu.",
+    "start_ms": 215970,
+    "end_ms": 222908
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Good point. Kavya, can you send the new screenshots once the menu designs are final?",
+    "start_ms": 223258,
+    "end_ms": 229427
+  },
+  {
+    "speaker": "Speaker B",
+    "text": "Yes, I'll export them after Thursday.",
+    "start_ms": 229777,
+    "end_ms": 232484
+  },
+  {
+    "speaker": "Speaker A",
+    "text": "Great. That's everything. Thanks everyone, and Daniel, maybe switch to water.",
+    "start_ms": 232834,
+    "end_ms": 237464
+  },
+  {
+    "speaker": "Speaker C",
+    "text": "No promises.",
+    "start_ms": 237814,
+    "end_ms": 238983
+  }
+]

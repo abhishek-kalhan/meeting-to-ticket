@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Priya Mehta",
+    "email": "priya.mehta@example.com",
+    "aliases": []
+  },
+  {
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "aliases": [
+      "RV"
+    ]
+  },
+  {
+    "name": "Neha Kapoor",
+    "email": "neha.kapoor@example.com",
+    "aliases": []
+  },
+  {
+    "name": "Arjun Mehra",
+    "email": null,
+    "aliases": []
+  }
+]
